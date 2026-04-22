@@ -20,12 +20,13 @@ This project follows a **Client-Server** style architecture:
 
 ## Installation
 
-#bash
+```bash
 pip install -r requirements.txt
 python -m src
+```
 
-Project Structure
-simple-download-manager/
+## Project Structure
+```simple-download-manager/
 ├── src/
 │   ├── core/              # Download engine
 │   │   ├── download_manager.py
@@ -44,12 +45,16 @@ simple-download-manager/
 ├── downloads/             # Default download folder
 ├── requirements.txt
 └── README.md
-Deliverables
+```
+## Deliverables
+```
 [x] Architecture document (README.md + docs/ARCHITECTURE.md)
 [x] Source code git repository
 [ ] Demo video (5-10 minutes) — to be recorded by student
 [x] Technical report (docs/DESIGN_DECISIONS.md)
-Usage
+```
+## Usage
+```
 Run the application: python -m src
 Paste a file URL in the URL field
 Click "Add Download" to start
@@ -62,7 +67,7 @@ requests — HTTP requests with Range support
 threading — Concurrent segment downloads
 tkinter — Native desktop GUI
 sqlite3 — Lightweight persistent storage
-
+```
 #Demo
 https://youtu.be/Bi1n7jHxyRc
 
