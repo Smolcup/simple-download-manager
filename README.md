@@ -20,9 +20,9 @@ This project follows a **Client-Server** style architecture:
 
 ## Installation
 
-```bash
+#bash
 pip install -r requirements.txt
-python -m src ```
+python -m src
 
 Project Structure
 simple-download-manager/
